@@ -23,4 +23,12 @@ export class AppComponent {
       this.items.pop();
     }
   }
+
+  removeItem(index: number) {
+    this.items.splice(index, 1);
+  }
+
+  clearList() {
+    this.items = [];
+  }
 }

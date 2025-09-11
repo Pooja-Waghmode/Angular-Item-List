@@ -1,0 +1,52 @@
+.container {
+    width: 30rem;
+    margin: auto;
+    position: relative;
+    top: 1rem;
+    left: 2rem;
+}
+
+h2 {
+    text-align: center;
+    font-family: monospace;
+    font-weight: bold;
+}
+
+.btn {
+    margin: 10px;
+    font-family: cursive;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.clear {
+    width: 200px;
+}
+
+.clearDiv {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+input::placeholder {
+    font-family: cursive;
+    opacity: 0.4;
+}
+
+.list {
+    margin: 10px;
+}
+
+.list .col-8 {
+    font-family: monospace;
+}

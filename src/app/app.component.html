@@ -1,12 +1,33 @@
-<h2>My Item List</h2>
+<div class="container">
+  <h2>My Item List</h2>
 
-<input type="text" [(ngModel)]="newItem" placeholder="Enter new item">
-<button (click)="addItem()">Add</button>
+  <div class="input-row">
+    <div class="input-group">
+      <input type="text" class="form-control" aria-describedby="inputGroup-sizing-default" placeholder="Please add item here">
+    </div>
+    <div class="add-btn">
+      <button type="button" class="btn btn-success" (click)="addItem()">Add</button>
+    </div>
+  </div>
 
-<ul>
-  <li *ngFor="let item of items"> {{ item }}</li>
-</ul>
+  <div class="list">
+    <ul>
+    <li *ngFor="let item of items; let i = index">
+      <div class="row align-items-center">
+        <div class="col-8">
+          {{ item }}
+        </div>
+        <div class="col-4 text-end">
+          <button type="button" (click)="removeItem(i)" class="btn btn-secondary">Remove</button>
+        </div>
+      </div>
+    </li>
+  </ul>
+  </div>
 
+  <p *ngIf="items.length === 0">No Items in list</p>
 
-<button (click)="deleteItem()">Delete</button>
-
+  <div class="clearDiv">
+    <button (click)="clearList()" class="btn btn-danger clear">Clear All</button>
+  </div>
+</div>
